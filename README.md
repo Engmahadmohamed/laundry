@@ -15,12 +15,14 @@ we used Claude Ai for workflow only .
 It is built with PHP, MySQL, HTML and one CSS file. It does not use a framework or JavaScript.
 
 ## Group members
-##Name:                                 ##ID:
-1: Dahir Hussein Hassan       		C1230264
-2: Mahad Mohamed Abdikarim    		C1230300
-3: Abdirahman Ismail Mohamed  		C1230265
-4: Abdiwali Ali Hared         		C1230840
-1. 
+
+| No. | Name | ID |
+|-----|------|----|
+| 1 | Dahir Hussein Hassan | C1230264 |
+| 2 | Mahad Mohamed Abdikarim | C1230300 |
+| 3 | Abdirahman Ismail Mohamed | C1230265 |
+| 4 | Abdiwali Ali Hared | C1230840 |
+
 ## How to run
 
 1. Copy this folder to `C:\xampp\htdocs\laundry`.
