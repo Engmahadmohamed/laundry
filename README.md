@@ -1,22 +1,26 @@
 # Laundry Management System
 
-Web Application Dev - PHP & MySQL, class CA23s
+Web Application Dev - PHP & MySQL.
 Jamhuriya University of Science & Technology
+Class: CA236
+Group: 5
 
 ## Project description
 
 A small system for a laundry shop. Staff record customers and orders, follow each order
 (Received, Washing, Ready, Delivered) and see which orders are paid. The admin also manages
 services, users and the system settings. All data is read from the database.
+we used Claude Ai for workflow only .
 
 It is built with PHP, MySQL, HTML and one CSS file. It does not use a framework or JavaScript.
 
 ## Group members
-
-1. (write name and ID)
-2. (write name and ID)
-3. (write name and ID)
-
+##Name:                                 ##ID:
+1: Dahir Hussein Hassan       		C1230264
+2: Mahad Mohamed Abdikarim    		C1230300
+3: Abdirahman Ismail Mohamed  		C1230265
+4: Abdiwali Ali Hared         		C1230840
+1. 
 ## How to run
 
 1. Copy this folder to `C:\xampp\htdocs\laundry`.
